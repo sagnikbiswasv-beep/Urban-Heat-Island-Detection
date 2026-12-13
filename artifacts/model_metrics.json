@@ -1,0 +1,57 @@
+{
+  "MAE": 0.33560325404262403,
+  "RMSE": 0.4953584786015003,
+  "R2": 0.9809369004382354,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "dataset_rows": 5000,
+  "features": [
+    "Elevation (m)",
+    "Land Cover",
+    "Energy Consumption (kWh)",
+    "Urban Greenness Ratio (%)",
+    "Wind Speed (km/h)",
+    "Albedo"
+  ],
+  "target": "UHI Intensity (\u00b0C)",
+  "feature_importance": [
+    {
+      "feature": "numeric__Energy Consumption (kWh)",
+      "importance": 0.924277896547677
+    },
+    {
+      "feature": "numeric__Urban Greenness Ratio (%)",
+      "importance": 0.025690939595717624
+    },
+    {
+      "feature": "land_cover__Land Cover_Industrial",
+      "importance": 0.0198133057420095
+    },
+    {
+      "feature": "numeric__Albedo",
+      "importance": 0.011485656599870489
+    },
+    {
+      "feature": "numeric__Wind Speed (km/h)",
+      "importance": 0.009648541925236755
+    },
+    {
+      "feature": "land_cover__Land Cover_Green Space",
+      "importance": 0.005907671968764639
+    },
+    {
+      "feature": "numeric__Elevation (m)",
+      "importance": 0.003090416350112342
+    },
+    {
+      "feature": "land_cover__Land Cover_Water",
+      "importance": 5.6071527628816756e-05
+    },
+    {
+      "feature": "land_cover__Land Cover_Urban",
+      "importance": 2.949974298292835e-05
+    }
+  ],
+  "data_note": "Synthetic data generated from predefined environmental relationships; not observed satellite or field measurements.",
+  "split_note": "Random 80/20 split of independently generated synthetic rows; metrics describe performance on this synthetic dataset only."
+}
